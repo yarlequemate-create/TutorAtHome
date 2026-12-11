@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reclamaciones y Sugerencias | Tutor At Home Madrid</title>
+  <meta name="description" content="Apartado oficial de reseñas, sugerencias y reclamaciones de Tutor At Home Madrid. Garantía de respuesta rápida y mejora continua.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Tutor At Home - Inicio">
+        <div class="logo-icon">TH</div>
+        <div>Tutor <span class="accent-blue">At Home</span></div>
+      </a>
+      <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="navPrincipal">
+        ☰ Menú
+      </button>
+      <nav id="navPrincipal" class="nav-principal" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios y Tarifas</a></li>
+          <li><a href="nosotros.html">¿Quiénes somos?</a></li>
+          <li><a href="resenas-faq.html">Reseñas y FAQ</a></li>
+          <li><a href="reclamaciones.html" class="active">Reclamaciones</a></li>
+          <li><a href="contacto.html" class="nav-cta">Contáctanos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="badge-etiqueta">Garantía de Calidad</span>
+        <h1>Apartado de Reclamaciones y Sugerencias</h1>
+        <p>Tu satisfacción y el bienestar educativo de tu hijo son nuestra prioridad. Si deseas dejar una reseña, proponer una mejora o presentar una reclamación formal, utiliza este canal directo.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div class="form-box">
+          <h2>Enviar Reclamación o Valoración</h2>
+          <p>Todas las comunicaciones quedan registradas y son atendidas por nuestro equipo de dirección académica en un plazo máximo de 24 horas laborables.</p>
+
+          <form class="js-managed-form" action="https://formspree.io/f/TU_ID_DE_FORMSPREE" method="POST">
+            <input type="hidden" name="_subject" value="Nueva Reclamación / Reseña - Tutor At Home">
+            <div class="form-group">
+              <label for="rec-nombre">Nombre y apellidos del padre/madre o tutor *</label>
+              <input type="text" id="rec-nombre" name="nombre" required placeholder="Ej. Laura Gómez">
+            </div>
+            <div class="form-group">
+              <label for="rec-email">Correo electrónico de contacto *</label>
+              <input type="email" id="rec-email" name="email" required placeholder="correo@ejemplo.es">
+            </div>
+            <div class="form-group">
+              <label for="rec-tipo">Tipo de comunicación *</label>
+              <select id="rec-tipo" name="tipo_comunicacion" required>
+                <option value="reclamacion">Reclamación formal sobre el servicio</option>
+                <option value="cambio_tutor">Solicitud de cambio de horario o docente</option>
+                <option value="sugerencia">Sugerencia de mejora</option>
+                <option value="resena">Enviar nueva reseña pública</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="rec-mensaje">Descripción detallada *</label>
+              <textarea id="rec-mensaje" name="mensaje" rows="5" required placeholder="Explícanos lo ocurrido o tu comentario..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Registrar Comunicación</button>
+            <div class="form-status" role="alert"></div>
+          </form>
+        </div>
+
+        <div>
+          <article class="card card-blue" style="margin-bottom: 1.5rem;">
+            <h3>Compromiso de Resolución Tutor At Home</h3>
+            <ul class="check-list">
+              <li>Acuse de recibo inmediato por correo electrónico.</li>
+              <li>Llamada telefónica desde nuestro teléfono fijo de atención en Madrid.</li>
+              <li>Reajuste sin coste de horarios o asignación de nuevo docente si fuera necesario.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Otros canales de atención directa</h3>
+            <p><strong>Teléfono fijo operador:</strong> +34 910 482 910</p>
+            <p><strong>Correo de calidad:</strong> calidad@tutorathome-madrid.es</p>
+            <p><strong>Tutorías de seguimiento:</strong> Por Zoom o Google Meet previa cita.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Tutor At Home Madrid</h3>
+        <p>Apoyo escolar personalizado a domicilio y online para estudiantes con dificultades de aprendizaje y necesidades educativas especiales (TEA, TDAH y refuerzo por asignaturas).</p>
+        <p><strong>Horario de atención:</strong> Lunes a Sábado de 09:00 a 20:00 h.</p>
+      </div>
+      <nav class="nav-secundario" aria-label="Menú secundario del pie de página">
+        <h3>Navegación Rápida</h3>
+        <ul>
+          <li><a href="index.html">Página de Inicio</a></li>
+          <li><a href="servicios.html">Clases, Plataforma e IA</a></li>
+          <li><a href="nosotros.html">¿Quiénes somos?</a></li>
+          <li><a href="resenas-faq.html">Reseñas y Preguntas Frecuentes</a></li>
+          <li><a href="reclamaciones.html">Atención y Reclamaciones</a></li>
+          <li><a href="contacto.html">Solicitar Plan de Estudio</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Contacto Directo</h3>
+        <p><strong>Ubicación:</strong> Madrid, España (Servicio a domicilio y online)</p>
+        <p><strong>Teléfono fijo:</strong> +34 910 482 910</p>
+        <p><strong>Correo:</strong> info@tutorathome-madrid.es</p>
+        <p><strong>Aulas virtuales:</strong> Zoom y Google Meet</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        © 2026 Tutor At Home Madrid · Todos los derechos reservados · Educación inclusiva y personalizada.
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

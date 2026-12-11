@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contáctanos | Tutor At Home Madrid</title>
+  <meta name="description" content="Contacta con Tutor At Home en Madrid para solicitar apoyo escolar a domicilio, clases online por Zoom/Meet o acceso a nuestra plataforma e IA.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Tutor At Home - Inicio">
+        <div class="logo-icon">TH</div>
+        <div>Tutor <span class="accent-blue">At Home</span></div>
+      </a>
+      <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="navPrincipal">
+        ☰ Menú
+      </button>
+      <nav id="navPrincipal" class="nav-principal" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios y Tarifas</a></li>
+          <li><a href="nosotros.html">¿Quiénes somos?</a></li>
+          <li><a href="resenas-faq.html">Reseñas y FAQ</a></li>
+          <li><a href="reclamaciones.html">Reclamaciones</a></li>
+          <li><a href="contacto.html" class="active nav-cta">Contáctanos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="badge-etiqueta">Primera Reunión y Diagnóstico</span>
+        <h1>Contáctanos</h1>
+        <p>Cuéntanos qué asignaturas necesita reforzar tu hijo, su disponibilidad horaria y si requiere atención especializada. Elaboraremos su plan de estudio personalizado.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div class="form-box">
+          <h2>Solicita tu Plan de Apoyo Escolar</h2>
+          <p>Rellena el formulario y nos pondremos en contacto contigo por teléfono o correo electrónico.</p>
+
+          <form class="js-managed-form" action="https://formspree.io/f/TU_ID_DE_FORMSPREE" method="POST">
+            <input type="hidden" name="_subject" value="Nueva Solicitud de Apoyo Escolar - Tutor At Home">
+
+            <div class="form-group">
+              <label for="nombre">Nombre del padre, madre o tutor *</label>
+              <input type="text" id="nombre" name="nombre" required placeholder="Ej. Ana García">
+            </div>
+
+            <div class="form-group">
+              <label for="email">Correo electrónico *</label>
+              <input type="email" id="email" name="email" required placeholder="tuemail@ejemplo.es">
+            </div>
+
+            <div class="form-group">
+              <label for="telefono">Teléfono de contacto *</label>
+              <input type="tel" id="telefono" name="telefono" required placeholder="+34 600 000 000">
+            </div>
+
+            <div class="form-group">
+              <label for="modalidad">Modalidad preferida *</label>
+              <select id="modalidad" name="modalidad" required>
+                <option value="hibrida">Combinada: Online entre semana + Presencial sábados</option>
+                <option value="domicilio">Clases a domicilio en Madrid (120 €)</option>
+                <option value="online">Clases online por Zoom / Google Meet (100 €)</option>
+                <option value="plataforma">Solo Plataforma Interactiva e IA (25 €/mes)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="asignaturas">Asignaturas y necesidades específicas *</label>
+              <textarea id="asignaturas" name="mensaje" rows="5" required placeholder="Indica curso, asignaturas (ej. Lengua, Física, Matemáticas), actividades extraescolares y si tiene necesidades educativas especiales..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Enviar Solicitud de Información</button>
+            <div class="form-status" role="alert"></div>
+          </form>
+        </div>
+
+        <div>
+          <article class="card" style="margin-bottom: 1.5rem;">
+            <h3>Información de Contacto Directo</h3>
+            <ul class="check-list">
+              <li><strong>Ubicación:</strong> Madrid, Comunidad de Madrid (Servicio a domicilio y online).</li>
+              <li><strong>Teléfono fijo operador:</strong> +34 910 482 910</li>
+              <li><strong>Correo electrónico:</strong> info@tutorathome-madrid.es</li>
+              <li><strong>Plataformas para clases online:</strong> Zoom y Google Meet</li>
+            </ul>
+          </article>
+
+          <article class="card card-blue">
+            <h3>¿Cómo empezamos?</h3>
+            <p><strong>1. Recopilación de información:</strong> Analizamos las asignaturas, horario escolar y extraescolares del alumno.</p>
+            <p><strong>2. Esquema de planificación:</strong> Diseñamos su horario equilibrado de estudio, deporte y ocio.</p>
+            <p><strong>3. Inicio de clases y acceso a IA:</strong> Asignamos el docente especializado y activamos su cuenta en la plataforma.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Tutor At Home Madrid</h3>
+        <p>Apoyo escolar personalizado a domicilio y online para estudiantes con dificultades de aprendizaje y necesidades educativas especiales (TEA, TDAH y refuerzo por asignaturas).</p>
+        <p><strong>Horario de atención:</strong> Lunes a Sábado de 09:00 a 20:00 h.</p>
+      </div>
+      <nav class="nav-secundario" aria-label="Menú secundario del pie de página">
+        <h3>Navegación Rápida</h3>
+        <ul>
+          <li><a href="index.html">Página de Inicio</a></li>
+          <li><a href="servicios.html">Clases, Plataforma e IA</a></li>
+          <li><a href="nosotros.html">¿Quiénes somos?</a></li>
+          <li><a href="resenas-faq.html">Reseñas y Preguntas Frecuentes</a></li>
+          <li><a href="reclamaciones.html">Atención y Reclamaciones</a></li>
+          <li><a href="contacto.html">Solicitar Plan de Estudio</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Contacto Directo</h3>
+        <p><strong>Ubicación:</strong> Madrid, España (Servicio a domicilio y online)</p>
+        <p><strong>Teléfono fijo:</strong> +34 910 482 910</p>
+        <p><strong>Correo:</strong> info@tutorathome-madrid.es</p>
+        <p><strong>Aulas virtuales:</strong> Zoom y Google Meet</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        © 2026 Tutor At Home Madrid · Todos los derechos reservados · Educación inclusiva y personalizada.
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
